@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Rincón Mágico de los Juegos | Aprende Jugando</title>
+  <meta name="description" content="Juegos educativos infantiles interactivos para aprender sílabas, horas, medidas y gramática de forma divertida.">
+  <meta name="theme-color" content="#38bdf8">
+
+  <!-- Tipografías divertidas y legibles para niños -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo animado con nubes y estrellas -->
+  <div class="background-decorations" aria-hidden="true">
+    <div class="floating-shape shape-1">⭐</div>
+    <div class="floating-shape shape-2">🎈</div>
+    <div class="floating-shape shape-3">🚀</div>
+    <div class="floating-shape shape-4">🎨</div>
+    <div class="floating-shape shape-5">🌟</div>
+  </div>
+
+  <header class="kid-header">
+    <div class="container header-container">
+      <div class="header-badge">🎮 ¡Aprender es divertido!</div>
+      <h1 class="kid-title">El Rincón Mágico de Juegos</h1>
+      <p class="kid-subtitle">¡Elige una aventura, supera los desafíos y demuestra todo lo que sabes!</p>
+      
+      <!-- Filtros por Categoría -->
+      <nav class="kid-filters" aria-label="Filtro de asignaturas">
+        <button class="filter-btn active" data-filter="all">
+          <span class="btn-icon">🌈</span> Todos los juegos
+        </button>
+        <button class="filter-btn" data-filter="lengua">
+          <span class="btn-icon">📚</span> Lengua y Palabras
+        </button>
+        <button class="filter-btn" data-filter="mates">
+          <span class="btn-icon">📐</span> Matemáticas y Tiempo
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="games-grid" id="gamesGrid" aria-label="Listado de juegos disponibles">
+
+      <!-- Juego 1: Sílabas Mágicas -->
+      <article class="kid-card card-yellow" data-category="lengua">
+        <div class="card-badge">Lectura & Vocabulario</div>
+        <div class="card-illustration">✨ 🪄 📖</div>
+        <div class="card-body">
+          <h2 class="card-title">Sílabas Mágicas</h2>
+          <p class="card-desc">
+            Aprende a separar palabras, descubrir golpes de voz y colocar tildes como un auténtico mago de las letras.
+          </p>
+          <div class="card-tags">
+            <span class="kid-tag">Sílabas</span>
+            <span class="kid-tag">Acentuación</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="https://rgarcial1983.github.io/silabas-magicas/" class="play-btn btn-yellow" target="_blank" rel="noopener noreferrer">
+            <span>¡Jugar ahora!</span>
+            <span class="play-icon">▶</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Juego 2: Horas Mágicas -->
+      <article class="kid-card card-cyan" data-category="mates">
+        <div class="card-badge">Tiempo & Relojes</div>
+        <div class="card-illustration">⏰ ⏳ 🕰️</div>
+        <div class="card-body">
+          <h2 class="card-title">Horas Mágicas</h2>
+          <p class="card-desc">
+            ¿Qué hora es? Domina los relojes de agujas y de números. ¡Aprende los cuartos, las medias y no llegues tarde!
+          </p>
+          <div class="card-tags">
+            <span class="kid-tag">Reloj analógico</span>
+            <span class="kid-tag">Digital</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="https://rgarcial1983.github.io/horas-magicas/" class="play-btn btn-cyan" target="_blank" rel="noopener noreferrer">
+            <span>¡A ver la hora!</span>
+            <span class="play-icon">▶</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Juego 3: Unidades de Medida -->
+      <article class="kid-card card-emerald" data-category="mates">
+        <div class="card-badge">Magnitudes & Escalas</div>
+        <div class="card-illustration">📏 ⚖️ 🧪</div>
+        <div class="card-body">
+          <h2 class="card-title">Unidades de Medida</h2>
+          <p class="card-desc">
+            Sube y baja por la escalera del metro, el litro y el gramo. ¡Convierte cantidades sin equivocarte de escalón!
+          </p>
+          <div class="card-tags">
+            <span class="kid-tag">Metros</span>
+            <span class="kid-tag">Litros</span>
+            <span class="kid-tag">Gramos</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="https://rgarcial1983.github.io/unidades-medida/" class="play-btn btn-emerald" target="_blank" rel="noopener noreferrer">
+            <span>¡A medir!</span>
+            <span class="play-icon">▶</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Juego 4: Género y Número -->
+      <article class="kid-card card-pink" data-category="lengua">
+        <div class="card-badge">Gramática Divertida</div>
+        <div class="card-illustration">🐱 🦁 🧩</div>
+        <div class="card-body">
+          <h2 class="card-title">Género y Número</h2>
+          <p class="card-desc">
+            ¿Uno o muchos? ¿Él o ella? Entrena la concordancia de palabras y sustantivos con divertidos retos de parejas.
+          </p>
+          <div class="card-tags">
+            <span class="kid-tag">Singular/Plural</span>
+            <span class="kid-tag">Masculino/Femenino</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <a href="https://rgarcial1983.github.io/genero-numero/" class="play-btn btn-pink" target="_blank" rel="noopener noreferrer">
+            <span>¡Comenzar reto!</span>
+            <span class="play-icon">▶</span>
+          </a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="kid-footer">
+    <div class="container footer-content">
+      <p class="footer-copy">Creado con ❤️ para que aprender sea siempre un juego.</p>
+      <div class="footer-links">
+        <a href="https://rgarcial1983.github.io/" class="portfolio-back-link">← Volver al Portfolio de Rafael García</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

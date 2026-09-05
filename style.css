@@ -1,0 +1,395 @@
+/* ==========================================================================
+   Variables & Paleta Infantil Colorida y Amigable
+   ========================================================================== */
+:root {
+  --font-display: 'Fredoka', cursive, sans-serif;
+  --font-body: 'Nunito', sans-serif;
+
+  /* Fondos amables */
+  --bg-sky: #f0f9ff;
+  --bg-card: #ffffff;
+  --text-dark: #1e293b;
+  --text-muted: #64748b;
+
+  /* Colores de Tarjetas y Botones */
+  --color-yellow: #fbbf24;
+  --color-yellow-bg: #fffbeb;
+  --color-yellow-border: #f59e0b;
+
+  --color-cyan: #38bdf8;
+  --color-cyan-bg: #f0f9ff;
+  --color-cyan-border: #0284c7;
+
+  --color-emerald: #34d399;
+  --color-emerald-bg: #ecfdf5;
+  --color-emerald-border: #059669;
+
+  --color-pink: #f472b6;
+  --color-pink-bg: #fdf2f8;
+  --color-pink-border: #db2777;
+
+  --radius-card: 24px;
+  --radius-btn: 18px;
+  --shadow-bubbly: 0 10px 25px -5px rgba(0, 0, 0, 0.07), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  --shadow-hover: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================================================
+   Reset & Estructura Base
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-sky);
+  color: var(--text-dark);
+  line-height: 1.5;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ==========================================================================
+   Fondo Decorativo Flotante
+   ========================================================================== */
+.background-decorations {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.floating-shape {
+  position: absolute;
+  font-size: 2.5rem;
+  opacity: 0.35;
+  animation: floatAround 12s ease-in-out infinite alternate;
+}
+
+.shape-1 { top: 10%; left: 5%; animation-duration: 9s; }
+.shape-2 { top: 25%; right: 8%; animation-duration: 14s; }
+.shape-3 { bottom: 20%; left: 8%; animation-duration: 11s; }
+.shape-4 { bottom: 15%; right: 12%; animation-duration: 10s; }
+.shape-5 { top: 50%; left: 48%; animation-duration: 16s; }
+
+@keyframes floatAround {
+  0% { transform: translateY(0px) rotate(0deg); }
+  100% { transform: translateY(-30px) rotate(15deg); }
+}
+
+/* ==========================================================================
+   Cabecera
+   ========================================================================== */
+.kid-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 4rem 1rem 2.5rem;
+}
+
+.header-badge {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #0284c7;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.4rem 1.25rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 10px rgba(2, 132, 199, 0.12);
+  margin-bottom: 1.25rem;
+  border: 2px solid #bae6fd;
+}
+
+.kid-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+  text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.8);
+}
+
+.kid-subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  color: var(--text-muted);
+  font-weight: 700;
+  max-width: 600px;
+  margin: 0 auto 2.25rem;
+}
+
+/* ==========================================================================
+   Filtros de Juegos
+   ========================================================================== */
+.kid-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background-color: #ffffff;
+  border: 3px solid #cbd5e1;
+  border-radius: 9999px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.65rem 1.4rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 4px 0 #cbd5e1;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #cbd5e1;
+  border-color: #94a3b8;
+}
+
+.filter-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #cbd5e1;
+}
+
+.filter-btn.active {
+  background-color: #0284c7;
+  color: #ffffff;
+  border-color: #0369a1;
+  box-shadow: 0 4px 0 #075985;
+}
+
+/* ==========================================================================
+   Grid de Tarjetas de Juegos
+   ========================================================================== */
+.main-content {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 5rem;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.kid-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-card);
+  padding: 2rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border: 4px solid transparent;
+  box-shadow: var(--shadow-bubbly);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.kid-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Variaciones cromáticas por tarjeta */
+.card-yellow { border-color: var(--color-yellow); background: linear-gradient(180deg, #ffffff 65%, var(--color-yellow-bg) 100%); }
+.card-cyan   { border-color: var(--color-cyan);   background: linear-gradient(180deg, #ffffff 65%, var(--color-cyan-bg) 100%); }
+.card-emerald{ border-color: var(--color-emerald);background: linear-gradient(180deg, #ffffff 65%, var(--color-emerald-bg) 100%); }
+.card-pink   { border-color: var(--color-pink);   background: linear-gradient(180deg, #ffffff 65%, var(--color-pink-bg) 100%); }
+
+.card-badge {
+  position: absolute;
+  top: -14px;
+  left: 1.5rem;
+  background-color: #ffffff;
+  border: 2px solid currentColor;
+  padding: 0.2rem 0.85rem;
+  border-radius: 9999px;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.card-yellow .card-badge { color: #b45309; }
+.card-cyan .card-badge   { color: #0369a1; }
+.card-emerald .card-badge{ color: #047857; }
+.card-pink .card-badge   { color: #be185d; }
+
+.card-illustration {
+  font-size: 3rem;
+  text-align: center;
+  margin: 0.75rem 0 1rem;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+}
+
+.card-body {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.6rem;
+  text-align: center;
+}
+
+.card-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.card-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.kid-tag {
+  background-color: rgba(0, 0, 0, 0.05);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 8px;
+  color: #475569;
+}
+
+/* ==========================================================================
+   Botón Gigante "¡Jugar!" (3D Push-Button)
+   ========================================================================== */
+.play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.85rem 1.2rem;
+  border-radius: var(--radius-btn);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  position: relative;
+}
+
+.btn-yellow {
+  background-color: var(--color-yellow);
+  color: #78350f;
+  box-shadow: 0 5px 0 var(--color-yellow-border);
+}
+.btn-yellow:hover { background-color: #fcd34d; }
+.btn-yellow:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-yellow-border); }
+
+.btn-cyan {
+  background-color: var(--color-cyan);
+  box-shadow: 0 5px 0 var(--color-cyan-border);
+}
+.btn-cyan:hover { background-color: #7dd3fc; }
+.btn-cyan:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-cyan-border); }
+
+.btn-emerald {
+  background-color: var(--color-emerald);
+  box-shadow: 0 5px 0 var(--color-emerald-border);
+}
+.btn-emerald:hover { background-color: #6ee7b7; }
+.btn-emerald:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-emerald-border); }
+
+.btn-pink {
+  background-color: var(--color-pink);
+  box-shadow: 0 5px 0 var(--color-pink-border);
+}
+.btn-pink:hover { background-color: #f49ac2; }
+.btn-pink:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-pink-border); }
+
+.play-icon {
+  background-color: rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   Pie de página
+   ========================================================================== */
+.kid-footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 2.5rem 1rem 3.5rem;
+  border-top: 2px dashed #cbd5e1;
+}
+
+.footer-copy {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 0.75rem;
+}
+
+.portfolio-back-link {
+  color: #0284c7;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-bottom: 2px dotted #0284c7;
+  transition: color 0.2s;
+}
+
+.portfolio-back-link:hover {
+  color: #0369a1;
+}
+
+/* ==========================================================================
+   Animaciones & Responsive
+   ========================================================================== */
+@media (max-width: 640px) {
+  .kid-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-btn {
+    justify-content: center;
+  }
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+}
