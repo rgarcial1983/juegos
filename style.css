@@ -28,6 +28,10 @@
   --color-pink-bg: #fdf2f8;
   --color-pink-border: #db2777;
 
+  --color-teal: #0e7c7b;
+  --color-teal-bg: #e0f2f1;
+  --color-teal-border: #0b6362;
+
   --radius-card: 24px;
   --radius-btn: 18px;
   --shadow-bubbly: 0 10px 25px -5px rgba(0, 0, 0, 0.07), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
@@ -216,6 +220,7 @@ body {
 .card-cyan   { border-color: var(--color-cyan);   background: linear-gradient(180deg, #ffffff 65%, var(--color-cyan-bg) 100%); }
 .card-emerald{ border-color: var(--color-emerald);background: linear-gradient(180deg, #ffffff 65%, var(--color-emerald-bg) 100%); }
 .card-pink   { border-color: var(--color-pink);   background: linear-gradient(180deg, #ffffff 65%, var(--color-pink-bg) 100%); }
+.card-teal  { border-color: var(--color-teal);  background: linear-gradient(180deg, #ffffff 65%, var(--color-teal-bg) 100%); }
 
 .card-badge {
   position: absolute;
@@ -235,6 +240,7 @@ body {
 .card-cyan .card-badge   { color: #0369a1; }
 .card-emerald .card-badge{ color: #047857; }
 .card-pink .card-badge   { color: #be185d; }
+.card-teal .card-badge  { color: #0b6362; }
 
 .card-illustration {
   font-size: 3rem;
@@ -334,6 +340,13 @@ body {
 }
 .btn-pink:hover { background-color: #f49ac2; }
 .btn-pink:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-pink-border); }
+
+.btn-teal {
+  background-color: var(--color-teal);
+  box-shadow: 0 5px 0 var(--color-teal-border);
+}
+.btn-teal:hover { background-color: #14a3a1; }
+.btn-teal:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--color-teal-border); }
 
 .play-icon {
   background-color: rgba(255, 255, 255, 0.35);
